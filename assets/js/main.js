@@ -230,47 +230,68 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
 
-const form = document.querySelector("form");
-form.addEventListener("submit", (event) => {
-  // prevent the form submit from refreshing the page
-  event.preventDefault();
+/**
+ * Send an email through the ZippMat contact endpoint (AWS SES + Lambda).
+ * Used by the contact forms (index.html, contact.html) and the
+ * products quote list (assets/js/products.js).
+ *
+ * The endpoint's POST response has no Access-Control-Allow-Origin header,
+ * so browsers refuse to let us read it even though the email is sent.
+ * We therefore send in "no-cors" mode (plain-text body, which the endpoint
+ * accepts) and treat any completed request as success. Only network
+ * failures are reported as errors. If CORS is ever enabled on the POST
+ * response in API Gateway, switch back to a normal request with
+ * "Content-Type: application/json" and check response.ok.
+ */
+function sendContactEmail({ name, email, phone, message }) {
+  return fetch("https://contact.zippmat.in/sendContactEmail", {
+    method: "POST",
+    mode: "no-cors",
+    headers: { "Content-Type": "text/plain;charset=UTF-8" },
+    body: JSON.stringify({ body: { name, email, phone, message } })
+  });
+}
 
-  console.log("form submitted!")
-  form.querySelector('.sent-message').classList.add('d-block');
+/**
+ * Contact forms (.php-email-form on index.html and contact.html)
+ */
+document.querySelectorAll("form.php-email-form").forEach((form) => {
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
 
-  const { name, email, phone, message } = event.target;
+    const loading = form.querySelector(".loading");
+    const errorMessage = form.querySelector(".error-message");
+    const sentMessage = form.querySelector(".sent-message");
+    const submitButton = form.querySelector('[type="submit"]');
 
-  // Use your API endpoint URL you copied from the previous step
-  const endpoint =
-    "https://contact.zippmat.in/sendContactEmail";
-  // We use JSON.stringify here so the data can be sent as a string via HTTP
-  const body = JSON.stringify({
-    body: {
+    loading?.classList.add("d-block");
+    errorMessage?.classList.remove("d-block");
+    sentMessage?.classList.remove("d-block");
+    if (submitButton) submitButton.disabled = true;
+
+    const { name, email, phone, message } = form;
+
+    sendContactEmail({
       name: name.value,
       email: email.value,
       phone: phone.value,
       message: message.value
-    }
+    })
+      .then(() => {
+        sentMessage?.classList.add("d-block");
+        form.reset();
+      })
+      .catch((error) => {
+        console.error(error);
+        if (errorMessage) {
+          errorMessage.textContent =
+            "Sorry, your message could not be sent. Please email us at contact@zippmat.com or call +91 63615 29249.";
+          errorMessage.classList.add("d-block");
+        }
+      })
+      .finally(() => {
+        loading?.classList.remove("d-block");
+        if (submitButton) submitButton.disabled = false;
+      });
   });
-  const requestOptions = {
-    method: "POST",
-    body,
-    headers: {
-      "Content-Type": "application/json",
-    }
-  };
-
-  fetch(endpoint, requestOptions)
-    .then((response) => {
-      if (!response.ok) throw new Error("Error in fetch");
-      return response.json();
-    })
-    .then((response) => {
-      form.querySelector('.sent-message').classList.add('d-block');
-      form.reset();
-    })
-    .catch((error) => {
-      document.getElementById("result-text").innerText =
-        "An unkown error occured.";
-    });
 });

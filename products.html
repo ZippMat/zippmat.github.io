@@ -216,14 +216,183 @@
       </div>
       <!-- End Breadcrumbs -->
 
-      <div class="iframe-wrapper">
-        <iframe
-          src="https://orion-zeta.vercel.app/"
-          frameborder="0"
-          class="responsive-iframe"
-          title="Products"
-        ></iframe>
+      <!-- ======= Product Catalogue ======= -->
+      <!-- Products are listed in assets/data/products.json and rendered by assets/js/products.js -->
+      <section class="catalog">
+        <div class="container">
+          <div class="catalog-intro">
+            <h3>Request a quote</h3>
+            <p>
+              Browse our range of construction and industrial materials, add what you need to your quote list, and send
+              us your requirements. Our team will get back to you with pricing and availability.
+            </p>
+          </div>
+
+          <div class="catalog-toolbar">
+            <div class="d-flex flex-wrap gap-2 align-items-center">
+              <div class="search-wrap">
+                <i class="bi bi-search"></i>
+                <input
+                  type="search"
+                  id="productSearch"
+                  class="form-control"
+                  placeholder="Search products"
+                  aria-label="Search products"
+                />
+              </div>
+              <button
+                type="button"
+                class="btn-quote"
+                data-bs-toggle="offcanvas"
+                data-bs-target="#quoteDrawer"
+                aria-controls="quoteDrawer"
+              >
+                <i class="bi bi-card-checklist"></i> Quote list <span class="badge" id="quoteCount">0</span>
+              </button>
+            </div>
+            <div
+              class="category-pills"
+              id="categoryPills"
+              role="tablist"
+              aria-label="Product categories"
+            ></div>
+          </div>
+
+          <div id="catalogList">
+            <p class="catalog-empty">Loading products…</p>
+          </div>
+        </div>
+      </section>
+      <!-- End Product Catalogue -->
+
+      <!-- ======= Quote list drawer ======= -->
+      <div
+        class="offcanvas offcanvas-end"
+        tabindex="-1"
+        id="quoteDrawer"
+        aria-labelledby="quoteDrawerLabel"
+      >
+        <div class="offcanvas-header border-bottom">
+          <h5
+            class="offcanvas-title"
+            id="quoteDrawerLabel"
+          >
+            Your quote list
+          </h5>
+          <button
+            type="button"
+            class="btn-close"
+            data-bs-dismiss="offcanvas"
+            aria-label="Close"
+          ></button>
+        </div>
+        <div class="offcanvas-body">
+          <form
+            id="rfqForm"
+            novalidate
+          >
+            <ul
+              class="quote-items"
+              id="quoteItems"
+            ></ul>
+            <p
+              class="quote-empty"
+              id="quoteEmpty"
+            >
+              Your quote list is empty. Add products from the catalogue to request a quote.
+            </p>
+
+            <h6 class="fw-bold mb-3">Your details</h6>
+            <div class="row g-3">
+              <div class="col-12">
+                <label for="rfqName">Name *</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="rfqName"
+                  name="name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label for="rfqCompany">Company *</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="rfqCompany"
+                  name="company"
+                  autocomplete="organization"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label for="rfqEmail">Email *</label>
+                <input
+                  type="email"
+                  class="form-control"
+                  id="rfqEmail"
+                  name="email"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="col-sm-7">
+                <label for="rfqPhone">Phone *</label>
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="rfqPhone"
+                  name="phone"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+              <div class="col-sm-5">
+                <label for="rfqPincode">Delivery pincode *</label>
+                <input
+                  type="text"
+                  inputmode="numeric"
+                  maxlength="6"
+                  class="form-control"
+                  id="rfqPincode"
+                  name="pincode"
+                  autocomplete="postal-code"
+                  required
+                />
+              </div>
+              <div class="col-12">
+                <label for="rfqMessage">Additional details</label>
+                <textarea
+                  class="form-control"
+                  id="rfqMessage"
+                  name="message"
+                  rows="3"
+                  placeholder="Specifications, grades, delivery timelines, etc."
+                ></textarea>
+              </div>
+              <div class="col-12">
+                <div
+                  class="form-status"
+                  id="rfqStatus"
+                  role="status"
+                  aria-live="polite"
+                ></div>
+              </div>
+              <div class="col-12">
+                <button
+                  type="submit"
+                  class="btn-quote w-100 py-2"
+                  id="rfqSubmit"
+                >
+                  Send quote request
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
       </div>
+      <!-- End Quote list drawer -->
     </main>
     <!-- End #main -->
 
@@ -250,5 +419,6 @@
 
     <!-- Template Main JS File -->
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/products.js"></script>
   </body>
 </html>

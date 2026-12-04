@@ -1,0 +1,618 @@
+{
+  "_comment": "ZippMat product catalogue shown on products.html. Edit this file to add/remove products. Categories appear in the order listed in \"categories\".",
+  "categories": [
+    "Our Brands",
+    "Steel",
+    "Cement & Allied Products",
+    "Bitumen",
+    "Bricks & Blocks",
+    "Polymers",
+    "Non-Ferrous",
+    "Flooring & Walling",
+    "Plywood",
+    "Paints & Polishes",
+    "Railway",
+    "Safety",
+    "Power Tools"
+  ],
+  "products": [
+    {
+      "name": "EkoBar GFRP",
+      "category": "Our Brands",
+      "image": "assets/img/ekobar/gfrp.jpg",
+      "link": "https://ekobar.in/"
+    },
+    {
+      "name": "EkoBlend GGBS",
+      "category": "Our Brands",
+      "image": "assets/img/ekoblend/about-ekoblend.png",
+      "link": "ekoblend.html"
+    },
+    {
+      "name": "TarShakti",
+      "category": "Our Brands",
+      "image": "https://tarshakti.com/assets/img/truck.jpg",
+      "link": "https://tarshakti.com/"
+    },
+    {
+      "name": "MS Binding Wire",
+      "category": "Steel",
+      "subcategory": "Binding Wire",
+      "image": "assets/img/product-catalog/Steel/Binding Wire/MS Binding Wire.jpg"
+    },
+    {
+      "name": "CR Coil",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/CR Coil.jpg"
+    },
+    {
+      "name": "Colour Coated Roofing Sheets",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/Colour Coated Roofing Sheets.jpg"
+    },
+    {
+      "name": "GI Sheet",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/GI Sheet.jpg"
+    },
+    {
+      "name": "GP Coil",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/GP Coil.jpg"
+    },
+    {
+      "name": "HR Coil",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/HR Coil.jpg"
+    },
+    {
+      "name": "HR Plate",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/HR Plate.jpg"
+    },
+    {
+      "name": "HR Sheet",
+      "category": "Steel",
+      "subcategory": "Coils & Plates",
+      "image": "assets/img/product-catalog/Steel/Coils & Plates/HR Sheet.jpg"
+    },
+    {
+      "name": "GI Coupler",
+      "category": "Steel",
+      "subcategory": "Coupler",
+      "image": "assets/img/product-catalog/Steel/Coupler/GI Coupler.jpeg"
+    },
+    {
+      "name": "Crash Barrier",
+      "category": "Steel",
+      "subcategory": "Fabricated Products",
+      "image": "assets/img/product-catalog/Steel/Fabricated Products/Crash Barrier.jpg"
+    },
+    {
+      "name": "Other Products",
+      "category": "Steel",
+      "subcategory": "Fabricated Products",
+      "image": "assets/img/product-catalog/Steel/Fabricated Products/Other Products.jpg"
+    },
+    {
+      "name": "Stirrups",
+      "category": "Steel",
+      "subcategory": "Fabricated Products",
+      "image": "assets/img/product-catalog/Steel/Fabricated Products/Stirrups.jpeg"
+    },
+    {
+      "name": "Structures",
+      "category": "Steel",
+      "subcategory": "Fabricated Products",
+      "image": "assets/img/product-catalog/Steel/Fabricated Products/Structures.jpg"
+    },
+    {
+      "name": "Wire Mesh",
+      "category": "Steel",
+      "subcategory": "Fabricated Products",
+      "image": "assets/img/product-catalog/Steel/Fabricated Products/Wire Mesh.jpg"
+    },
+    {
+      "name": "HT Strands",
+      "category": "Steel",
+      "subcategory": "HT Strands",
+      "image": "assets/img/product-catalog/Steel/HT Strands/HT Strands.jpg"
+    },
+    {
+      "name": "GI Pipe",
+      "category": "Steel",
+      "subcategory": "Pipes",
+      "image": "assets/img/product-catalog/Steel/Pipes/GI Pipes.jpg"
+    },
+    {
+      "name": "MS Pipe",
+      "category": "Steel",
+      "subcategory": "Pipes",
+      "image": "assets/img/product-catalog/Steel/Pipes/MS Pipe.jpg"
+    },
+    {
+      "name": "Billets",
+      "category": "Steel",
+      "subcategory": "Raw Materials",
+      "image": "assets/img/product-catalog/Steel/Raw Materials/Billets.jpeg"
+    },
+    {
+      "name": "Ingot",
+      "category": "Steel",
+      "subcategory": "Raw Materials",
+      "image": "assets/img/product-catalog/Steel/Raw Materials/Ingot.jpg"
+    },
+    {
+      "name": "Pig Iron",
+      "category": "Steel",
+      "subcategory": "Raw Materials",
+      "image": "assets/img/product-catalog/Steel/Raw Materials/Pig Iron.jpg"
+    },
+    {
+      "name": "Scrap",
+      "category": "Steel",
+      "subcategory": "Raw Materials",
+      "image": "assets/img/product-catalog/Steel/Raw Materials/Scrap.jpg"
+    },
+    {
+      "name": "Primary",
+      "category": "Steel",
+      "subcategory": "Rebar",
+      "image": "assets/img/product-catalog/Steel/Rebar/Rebar - Primary.jpg"
+    },
+    {
+      "name": "Secondary",
+      "category": "Steel",
+      "subcategory": "Rebar",
+      "image": "assets/img/product-catalog/Steel/Rebar/Rebar - Secondary.jpg"
+    },
+    {
+      "name": "Other Products",
+      "category": "Steel",
+      "subcategory": "Stainless Steel Products",
+      "image": "assets/img/product-catalog/Steel/Stainless Steel Products/Other Products.jpg"
+    },
+    {
+      "name": "SS Coils",
+      "category": "Steel",
+      "subcategory": "Stainless Steel Products",
+      "image": "assets/img/product-catalog/Steel/Stainless Steel Products/SS Coils.jpg"
+    },
+    {
+      "name": "SS Flats",
+      "category": "Steel",
+      "subcategory": "Stainless Steel Products",
+      "image": "assets/img/product-catalog/Steel/Stainless Steel Products/SS Flats.jpg"
+    },
+    {
+      "name": "SS Sheet",
+      "category": "Steel",
+      "subcategory": "Stainless Steel Products",
+      "image": "assets/img/product-catalog/Steel/Stainless Steel Products/SS Sheet.jpg"
+    },
+    {
+      "name": "Angles",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Angles.jpg"
+    },
+    {
+      "name": "Beams & Columns",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Beams & Columns.jpg"
+    },
+    {
+      "name": "Bright Bars",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Bright Bars.jpg"
+    },
+    {
+      "name": "Channels",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Channels.jpg"
+    },
+    {
+      "name": "GI Patti",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/GI Patti.jpg"
+    },
+    {
+      "name": "Hexagon Bars",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Hexagon Bars.jpg"
+    },
+    {
+      "name": "MS Flats",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/MS Flats.jpg"
+    },
+    {
+      "name": "MS Rod",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/MS Rod.jpg"
+    },
+    {
+      "name": "MS Tube",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/MS Tube.jpg"
+    },
+    {
+      "name": "Round Bars",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Round Bars.jpg"
+    },
+    {
+      "name": "Solar Structures",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Solar Structures.jpg"
+    },
+    {
+      "name": "Square Bars",
+      "category": "Steel",
+      "subcategory": "Structural Steel",
+      "image": "assets/img/product-catalog/Steel/Structural Steel/Square Bars.jpg"
+    },
+    {
+      "name": "Wire Rod",
+      "category": "Steel",
+      "subcategory": "Wire Rod",
+      "image": "assets/img/product-catalog/Steel/Wire Rod/Wire Rod.jpg"
+    },
+    {
+      "name": "Aggregates",
+      "category": "Cement & Allied Products",
+      "subcategory": "Aggregates",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Aggregates/Aggregates.jpg"
+    },
+    {
+      "name": "OPC 43",
+      "category": "Cement & Allied Products",
+      "subcategory": "Cement",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Cement/OPC, PPC, SSC.jpg"
+    },
+    {
+      "name": "OPC 53",
+      "category": "Cement & Allied Products",
+      "subcategory": "Cement",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Cement/OPC, PPC, SSC.jpg"
+    },
+    {
+      "name": "PPC",
+      "category": "Cement & Allied Products",
+      "subcategory": "Cement",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Cement/OPC, PPC, SSC.jpg"
+    },
+    {
+      "name": "PSC",
+      "category": "Cement & Allied Products",
+      "subcategory": "Cement",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Cement/OPC, PPC, SSC.jpg"
+    },
+    {
+      "name": "White Cement",
+      "category": "Cement & Allied Products",
+      "subcategory": "Cement",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Cement/White Cement.jpg"
+    },
+    {
+      "name": "Industrial Ash",
+      "category": "Cement & Allied Products",
+      "subcategory": "Industrial Ash",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Industrial Ash/Industrial Ash.jpg"
+    },
+    {
+      "name": "Precast Products",
+      "category": "Cement & Allied Products",
+      "subcategory": "Precast Products",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Precase Products/Precast Products.jpg"
+    },
+    {
+      "name": "Plaster & Mortars",
+      "category": "Cement & Allied Products",
+      "subcategory": "Ready Mix Plaster",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Ready Mix Plaster/Plaster & Mortars.jpg"
+    },
+    {
+      "name": "Powder Ready Plast",
+      "category": "Cement & Allied Products",
+      "subcategory": "Ready Mix Plaster",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Ready Mix Plaster/Powder Ready Plast.jpg"
+    },
+    {
+      "name": "Admixture",
+      "category": "Cement & Allied Products",
+      "subcategory": "Readymix Concrete",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Readymix Concrete/Admixture.jpg"
+    },
+    {
+      "name": "Customised Concrete",
+      "category": "Cement & Allied Products",
+      "subcategory": "Readymix Concrete",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Readymix Concrete/Customised Concrete.jpg"
+    },
+    {
+      "name": "Specialty Concrete",
+      "category": "Cement & Allied Products",
+      "subcategory": "Readymix Concrete",
+      "image": "assets/img/product-catalog/Cement & Allied Products/Readymix Concrete/Specialty Concrete.jpg"
+    },
+    {
+      "name": "Lube Oil",
+      "category": "Bitumen",
+      "subcategory": "Base Oil",
+      "image": "assets/img/product-catalog/Bitumen/Base Oil/Lube Oil.jpg"
+    },
+    {
+      "name": "Medium Setting",
+      "category": "Bitumen",
+      "subcategory": "Bituminous Emulsions",
+      "image": "assets/img/product-catalog/Bitumen/Bituminous Emulsions/Rapid, Slow, Medium Setting.jpg"
+    },
+    {
+      "name": "Rapid Setting",
+      "category": "Bitumen",
+      "subcategory": "Bituminous Emulsions",
+      "image": "assets/img/product-catalog/Bitumen/Bituminous Emulsions/Rapid, Slow, Medium Setting.jpg"
+    },
+    {
+      "name": "Slow Setting",
+      "category": "Bitumen",
+      "subcategory": "Bituminous Emulsions",
+      "image": "assets/img/product-catalog/Bitumen/Bituminous Emulsions/Rapid, Slow, Medium Setting.jpg"
+    },
+    {
+      "name": "LDO (Light Diesel Oil)",
+      "category": "Bitumen",
+      "subcategory": "LDO (Light Diesel Oil)",
+      "image": "assets/img/product-catalog/Bitumen/LDO (Light Diesel Oil).jpg"
+    },
+    {
+      "name": "Crumb Rubber Modified",
+      "category": "Bitumen",
+      "subcategory": "Modified Bitumen",
+      "image": "assets/img/product-catalog/Bitumen/Modified Bitumen/Crumb Rubber Modified.jpg"
+    },
+    {
+      "name": "Polymer Modified",
+      "category": "Bitumen",
+      "subcategory": "Modified Bitumen",
+      "image": "assets/img/product-catalog/Bitumen/Modified Bitumen/Polymer Modified.jpg"
+    },
+    {
+      "name": "Special Grade",
+      "category": "Bitumen",
+      "subcategory": "Special Grade",
+      "image": "assets/img/product-catalog/Bitumen/Special Grade/Special Grade.jpg"
+    },
+    {
+      "name": "Other Products",
+      "category": "Bitumen",
+      "subcategory": "Viscosity Grade",
+      "image": "assets/img/product-catalog/Bitumen/Viscosity Grade/VG30, VG40, VG10, Other Products.jpg"
+    },
+    {
+      "name": "VG 10",
+      "category": "Bitumen",
+      "subcategory": "Viscosity Grade",
+      "image": "assets/img/product-catalog/Bitumen/Viscosity Grade/VG30, VG40, VG10, Other Products.jpg"
+    },
+    {
+      "name": "VG 30",
+      "category": "Bitumen",
+      "subcategory": "Viscosity Grade",
+      "image": "assets/img/product-catalog/Bitumen/Viscosity Grade/VG30, VG40, VG10, Other Products.jpg"
+    },
+    {
+      "name": "VG 40",
+      "category": "Bitumen",
+      "subcategory": "Viscosity Grade",
+      "image": "assets/img/product-catalog/Bitumen/Viscosity Grade/VG30, VG40, VG10, Other Products.jpg"
+    },
+    {
+      "name": "AAC Blocks",
+      "category": "Bricks & Blocks",
+      "image": "assets/img/product-catalog/Bricks & Blocks/AAC Blocks.jpg"
+    },
+    {
+      "name": "Block Adhesives & Accessories",
+      "category": "Bricks & Blocks",
+      "image": "assets/img/product-catalog/Bricks & Blocks/Block Adhesives & Accessories.jpg"
+    },
+    {
+      "name": "Paver Blocks",
+      "category": "Bricks & Blocks",
+      "image": "assets/img/product-catalog/Bricks & Blocks/Paver Blocks.jpg"
+    },
+    {
+      "name": "HDPE",
+      "category": "Polymers",
+      "image": "assets/img/product-catalog/Polymers/HDPE Pipes.jpg"
+    },
+    {
+      "name": "PVC",
+      "category": "Polymers",
+      "image": "assets/img/product-catalog/Polymers/PVC Pipes.jpg"
+    },
+    {
+      "name": "Aluminium Scrap",
+      "category": "Non-Ferrous",
+      "subcategory": "Aluminium",
+      "image": "assets/img/product-catalog/Non-Ferrous/Aluminium/Aluminium Scrap.jpg"
+    },
+    {
+      "name": "Billet",
+      "category": "Non-Ferrous",
+      "subcategory": "Aluminium",
+      "image": "assets/img/product-catalog/Non-Ferrous/Aluminium/Aluminium Billet.jpg"
+    },
+    {
+      "name": "Ingot",
+      "category": "Non-Ferrous",
+      "subcategory": "Aluminium",
+      "image": "assets/img/product-catalog/Non-Ferrous/Aluminium/Aluminium Ingot.jpg"
+    },
+    {
+      "name": "Wire Rod",
+      "category": "Non-Ferrous",
+      "subcategory": "Aluminium",
+      "image": "assets/img/product-catalog/Non-Ferrous/Aluminium/Aluminium Wire Rod.jpg"
+    },
+    {
+      "name": "Brass Rod",
+      "category": "Non-Ferrous",
+      "subcategory": "Brass",
+      "image": "assets/img/product-catalog/Non-Ferrous/Brass/Brass Rod.jpg"
+    },
+    {
+      "name": "Cathode",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Cathode.jpg"
+    },
+    {
+      "name": "Copper Conductor",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Conductor.jpg"
+    },
+    {
+      "name": "Enamel Copper Wire",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Enamel Copper Wire.jpg"
+    },
+    {
+      "name": "Rod",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Rod.jpg"
+    },
+    {
+      "name": "Scrap",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Scrap.jpg"
+    },
+    {
+      "name": "Strips",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Strips.jpg"
+    },
+    {
+      "name": "Tubes",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Tubes.jpg"
+    },
+    {
+      "name": "Wire Rod",
+      "category": "Non-Ferrous",
+      "subcategory": "Copper",
+      "image": "assets/img/product-catalog/Non-Ferrous/Copper/Copper Rod.jpg"
+    },
+    {
+      "name": "Tin Ingots",
+      "category": "Non-Ferrous",
+      "subcategory": "Tin",
+      "image": "assets/img/product-catalog/Non-Ferrous/Tin/Tin Ingots.jpg"
+    },
+    {
+      "name": "Ingot",
+      "category": "Non-Ferrous",
+      "subcategory": "Zinc",
+      "image": "assets/img/product-catalog/Non-Ferrous/Zinc/Zinc Ingot.jpg"
+    },
+    {
+      "name": "Cladding & Facade",
+      "category": "Flooring & Walling",
+      "image": "assets/img/product-catalog/Flooring & Walling/Cladding & Facade.jpg"
+    },
+    {
+      "name": "Doors & Windows",
+      "category": "Flooring & Walling",
+      "image": "assets/img/product-catalog/Flooring & Walling/Doors & Windows.jpg"
+    },
+    {
+      "name": "Tiles",
+      "category": "Flooring & Walling",
+      "image": "assets/img/product-catalog/Flooring & Walling/Tiles.jpg"
+    },
+    {
+      "name": "Wood & Vinyl Flooring",
+      "category": "Flooring & Walling",
+      "image": "assets/img/product-catalog/Flooring & Walling/Wood & Vinyl Flooring.jpg"
+    },
+    {
+      "name": "Plywood",
+      "category": "Plywood",
+      "image": "assets/img/product-catalog/Plywood/Plywood.jpg"
+    },
+    {
+      "name": "Paints & Polishes",
+      "category": "Paints & Polishes",
+      "image": "assets/img/product-catalog/Paints & Polishes/Paints & Polishes.jpg"
+    },
+    {
+      "name": "Thermoplastic Paint",
+      "category": "Paints & Polishes",
+      "image": "assets/img/product-catalog/Paints & Polishes/Thermoplastic Paint.jpg"
+    },
+    {
+      "name": "Catenary Cables",
+      "category": "Railway",
+      "image": "assets/img/product-catalog/Railway/Catenary Cables.jpg"
+    },
+    {
+      "name": "OHE Fabricated Masts",
+      "category": "Railway",
+      "image": "assets/img/product-catalog/Railway/OHE Fabricated Masts.jpg"
+    },
+    {
+      "name": "Other Products",
+      "category": "Railway",
+      "image": "assets/img/product-catalog/Railway/Railway Other Products.jpg"
+    },
+    {
+      "name": "Signalling Products",
+      "category": "Railway",
+      "image": "assets/img/product-catalog/Railway/Signalling Products.jpg"
+    },
+    {
+      "name": "Fire Safety Equipment",
+      "category": "Safety",
+      "image": "assets/img/product-catalog/Safety/Fire Safety Equipment.jpg"
+    },
+    {
+      "name": "Hoist",
+      "category": "Safety",
+      "image": "assets/img/product-catalog/Safety/Hoist.jpg"
+    },
+    {
+      "name": "PPE",
+      "category": "Safety",
+      "image": "assets/img/product-catalog/Safety/PPE.jpg"
+    },
+    {
+      "name": "Power Tools",
+      "category": "Power Tools",
+      "image": "assets/img/product-catalog/Power Tools/Power Tools.jpg"
+    }
+  ]
+}
